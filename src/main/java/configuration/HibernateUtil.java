@@ -13,7 +13,9 @@ import entity.Ordine;
 import entity.Residenza;
 
 public class HibernateUtil {
-private static SessionFactory sessionFactory;
+
+	
+	private static SessionFactory sessionFactory;
 	
 	
 	

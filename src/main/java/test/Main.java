@@ -23,11 +23,9 @@ public class Main {
 	     Ordine ordine2 = new Ordine("5/02/2026", 150, 3);
 	     Ordine ordine3 = new Ordine("20/02/2026", 200, 5);
 
-	     
 	     ordine1.setAcquirente(acq1);
 	     ordine2.setAcquirente(acq2);
 	     ordine3.setAcquirente(acq3);
-	     
 	     acquirenteDao.insertMany(Arrays.asList(acq1, acq2, acq3));
 	     ordineDao.insertMany(Arrays.asList(ordine1, ordine2, ordine3));
 	     

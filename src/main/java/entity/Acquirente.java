@@ -1,5 +1,6 @@
 package entity;
 
+import java.util.ArrayList;
 import java.util.List;
 
 import javax.persistence.CascadeType;
@@ -25,11 +26,13 @@ public class Acquirente {
 
 	
 	@OneToMany(mappedBy = "acquirente", cascade = CascadeType.ALL)
-	private List<Ordine> ordini;;
+	private List<Ordine> ordini;
 	
 	
 
-	public Acquirente() {}
+	public Acquirente() {
+		ordini = new ArrayList<Ordine>();
+	}
 	
 
 
@@ -39,6 +42,7 @@ public class Acquirente {
 		this.cognome = cognome;
 		this.telefono = telefono;
 		this.residenza = residenza;
+		ordini = new ArrayList<Ordine>();
 	}
 
 
